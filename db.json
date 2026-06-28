@@ -1,0 +1,39 @@
+{
+  "contactos": [
+    {
+      "nombre": "Gaston Lazarte",
+      "telefono": "3813327178",
+      "correo": "lazartegaston708@gmail.com",
+      "grupoId": "1EIBlWprbVo",
+      "id": "n-ADFqHuoE8"
+    },
+    {
+      "nombre": "yoo",
+      "telefono": "234643",
+      "correo": "dada@gmail.com",
+      "grupoId": "wjMuAMvZRrQ",
+      "notas": "contacto de prueba",
+      "id": "HeDGdtF-FaQ"
+    },
+    {
+      "nombre": "karina",
+      "telefono": "3813327178",
+      "correo": "Lazartek@gmail.cok",
+      "grupoId": null,
+      "notas": "un contacto mas de prueba",
+      "id": "JF44cyUjcPM"
+    }
+  ],
+  "grupos": [
+    {
+      "nombre": "Companyy",
+      "id": "1EIBlWprbVo"
+    },
+    {
+      "nombre": "Familia",
+      "id": "wjMuAMvZRrQ"
+    }
+  ],
+  "notas": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grupos</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-row">
+            <a href="bienvenida.html" class="brand">Agenda de Contactos</a>
+            <nav class="site-nav">
+                <a href="bienvenida.html" class="nav-link">Inicio</a>
+                <a href="contactos.html" class="nav-link">Contactos</a>
+                <a href="grupos.html" class="nav-link active">Grupos</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page-content">
+        <section class="page-intro container">
+            <div>
+                <p class="eyebrow">Grupos</p>
+                <h1>Organiza tus contactos por categorías</h1>
+                <p class="intro-text">Crea grupos nuevos y administra tus categorías de contactos con facilidad.</p>
+            </div>
+        </section>
+
+        <div class="content-grid container">
+            <section class="panel formulario-panel">
+                <h2>Crear grupo</h2>
+                <p class="panel-text">Agrega un grupo para clasificar tus contactos.</p>
+                <input type="text" id="nombreGrupo" placeholder="Ej: Familia">
+                <button id="btnGuardarGrupo" class="btn btn-primary">Guardar Grupo</button>
+            </section>
+
+            <section class="panel lista-panel" id="listaGrupos">
+                <h2>Grupos existentes</h2>
+                <p class="panel-text">Tus grupos aparecerán aquí.</p>
+            </section>
+        </div>
+
+        <div class="content-grid container">
+            <section class="panel formulario-panel">
+                <h2>Agregar contacto a grupo</h2>
+                <p class="panel-text">Selecciona un contacto y asígnalo a un grupo existente.</p>
+                <select id="selectContacto" placeholder="Selecciona un contacto">
+                    <option value="">-- Selecciona un contacto --</option>
+                </select>
+                <select id="selectGrupoDestino" placeholder="Selecciona un grupo">
+                    <option value="">-- Selecciona un grupo --</option>
+                </select>
+                <button id="btnAgregarContacto" class="btn btn-primary">Agregar a Grupo</button>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Modal de Alerta Personalizado -->
+    <div id="modalAlerta" class="modal-overlay" style="display: none;">
+        <div class="modal-contenido">
+            <h2 class="modal-titulo">ATENCION</h2>
+            <p id="modalTexto" class="modal-texto"></p>
+            <button id="btnModalAceptar" class="btn btn-primary">Aceptar</button>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/grupos.js"></script>
+</body>
+
+</html>
